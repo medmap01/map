@@ -17,16 +17,8 @@ tailwind.config = {
         mono: ['JetBrains Mono', 'monospace']
       },
       colors: {
-        ncnavy: {
-          950: '#07142B',
-          900: '#0F2952',
-          800: '#173C75',
-          700: '#1F519E',
-          100: '#E6EEF9',
-          50: '#F3F7FD'
-        },
-        nccardinal: '#C8102E',
-        ncpine: '#166534'
+        ncnavy: { 950: '#07142B', 900: '#0F2952', 800: '#173C75', 700: '#1F519E', 100: '#E6EEF9', 50: '#F3F7FD' },
+        nccardinal: '#C8102E', ncpine: '#166534'
       }
     }
   }
@@ -34,27 +26,15 @@ tailwind.config = {
 </script>
 <style>
 :root {
-  --bg-app: #f8fafc;
-  --bg-surface: #ffffff;
-  --bg-surface-alt: #f1f5f9;
-  --bg-header: #07142b;
-  --text-header: #ffffff;
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --border-color: #cbd5e1;
-  --accent-primary: #0f2952;
-  --accent-emerald: #10b981;
-  --map-ocean-1: #dbeafe;
-  --map-ocean-2: #bdd7f5;
-  --sidebar-width: 410px;
-  --bottom-height: 250px;
-  --font-scale: 1;
+  --bg-app: #f8fafc; --bg-surface: #ffffff; --bg-surface-alt: #f1f5f9;
+  --bg-header: #07142b; --text-header: #ffffff; --text-primary: #0f172a;
+  --text-secondary: #475569; --border-color: #cbd5e1; --accent-primary: #0f2952;
+  --accent-emerald: #10b981; --map-ocean-1: #dbeafe; --map-ocean-2: #bdd7f5;
+  --sidebar-width: 410px; --bottom-height: 250px; --font-scale: 1;
 }
-html {
-  font-size: calc(16px * var(--font-scale));
-}
+html { font-size: calc(16px * var(--font-scale)); }
 
-/* SCROLL FIX: allow page scrolling vertically */
+/* Allow page scrolling */
 html, body {
   min-height: 100%;
   height: auto;
@@ -66,83 +46,40 @@ html, body {
   color: var(--text-primary);
 }
 
-/* Theme Overrides */
 body[data-theme="dark"] {
-  --bg-app: #090d16;
-  --bg-surface: #111827;
-  --bg-surface-alt: #1f2937;
-  --bg-header: #030712;
-  --text-header: #f8fafc;
-  --text-primary: #f1f5f9;
-  --text-secondary: #94a3b8;
-  --border-color: #334155;
-  --accent-primary: #38bdf8;
-  --map-ocean-1: #0c192c;
-  --map-ocean-2: #060d18;
+  --bg-app: #090d16; --bg-surface: #111827; --bg-surface-alt: #1f2937;
+  --bg-header: #030712; --text-header: #f8fafc; --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8; --border-color: #334155; --accent-primary: #38bdf8;
+  --map-ocean-1: #0c192c; --map-ocean-2: #060d18;
 }
 body[data-theme="contrast"] {
-  --bg-app: #ffffff;
-  --bg-surface: #ffffff;
-  --bg-surface-alt: #f3f4f6;
-  --bg-header: #000000;
-  --text-header: #ffff00;
-  --text-primary: #000000;
-  --text-secondary: #111827;
-  --border-color: #000000;
-  --accent-primary: #0000cc;
-  --map-ocean-1: #e0f2fe;
-  --map-ocean-2: #bae6fd;
+  --bg-app: #ffffff; --bg-surface: #ffffff; --bg-surface-alt: #f3f4f6;
+  --bg-header: #000000; --text-header: #ffff00; --text-primary: #000000;
+  --text-secondary: #111827; --border-color: #000000; --accent-primary: #0000cc;
+  --map-ocean-1: #e0f2fe; --map-ocean-2: #bae6fd;
 }
 body[data-theme="carolina"] {
-  --bg-app: #f0f6fc;
-  --bg-surface: #ffffff;
-  --bg-surface-alt: #e6f0fa;
-  --bg-header: #13294b;
-  --text-header: #ffffff;
-  --text-primary: #13294b;
-  --text-secondary: #334e68;
-  --border-color: #bcccdc;
-  --accent-primary: #4b9cd3;
-  --map-ocean-1: #d9ecfa;
-  --map-ocean-2: #b3daf5;
+  --bg-app: #f0f6fc; --bg-surface: #ffffff; --bg-surface-alt: #e6f0fa;
+  --bg-header: #13294b; --text-header: #ffffff; --text-primary: #13294b;
+  --text-secondary: #334e68; --border-color: #bcccdc; --accent-primary: #4b9cd3;
+  --map-ocean-1: #d9ecfa; --map-ocean-2: #b3daf5;
 }
-.themed-surface {
-  background-color: var(--bg-surface);
-  color: var(--text-primary);
-  border-color: var(--border-color);
-}
-.themed-surface-alt {
-  background-color: var(--bg-surface-alt);
-  color: var(--text-primary);
-  border-color: var(--border-color);
-}
-.themed-header {
-  background-color: var(--bg-header);
-  color: var(--text-header);
-  border-color: var(--border-color);
-}
-.themed-muted {
-  color: var(--text-secondary);
-}
+.themed-surface { background-color: var(--bg-surface); color: var(--text-primary); border-color: var(--border-color); }
+.themed-surface-alt { background-color: var(--bg-surface-alt); color: var(--text-primary); border-color: var(--border-color); }
+.themed-header { background-color: var(--bg-header); color: var(--text-header); border-color: var(--border-color); }
+.themed-muted { color: var(--text-secondary); }
 
-/* Custom Scrollbars */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 9999px; }
 
-/* Map Canvas */
 #map-viewport {
   background: radial-gradient(circle at 78% 58%, var(--map-ocean-1) 0%, var(--map-ocean-2) 100%);
-  cursor: grab;
-  user-select: none;
-  touch-action: none;
+  cursor: grab; user-select: none; touch-action: none;
 }
 #map-viewport:active { cursor: grabbing; }
 
-.nc-county-poly {
-  transition: fill 0.25s ease, fill-opacity 0.2s ease, stroke 0.2s ease, stroke-width 0.2s ease;
-  cursor: pointer;
-}
+.nc-county-poly { transition: fill 0.25s ease, fill-opacity 0.2s ease, stroke 0.2s ease, stroke-width 0.2s ease; cursor: pointer; }
 .nc-county-poly:hover { filter: brightness(0.94); }
 
 .pharm-pin-group { cursor: pointer; transition: transform 0.15s ease; }
@@ -152,20 +89,12 @@ body[data-theme="carolina"] {
   75% { transform: scale(2.1); opacity: 0; }
   100% { transform: scale(2.1); opacity: 0; }
 }
-.selected-pulse {
-  animation: pulseRing 2s infinite;
-  transform-box: fill-box;
-  transform-origin: center;
-}
+.selected-pulse { animation: pulseRing 2s infinite; transform-box: fill-box; transform-origin: center; }
 
-/* Workspace Grid Defaults */
 #workspace-shell {
-  display: grid;
-  flex: 1;
-  min-height: 0;
+  display: grid; flex: 1; min-height: 0;
   overflow: visible;
-  position: relative;
-  transition: all 0.25s ease;
+  position: relative; transition: all 0.25s ease;
 }
 #workspace-shell[data-layout="left-split"] {
   grid-template-columns: var(--sidebar-width) 1fr;
@@ -178,9 +107,7 @@ body[data-theme="carolina"] {
   grid-template-areas: "map directory" "discount directory";
 }
 #workspace-shell[data-layout="fullscreen-hud"] {
-  grid-template-columns: 1fr;
-  grid-template-rows: 1fr;
-  grid-template-areas: "map";
+  grid-template-columns: 1fr; grid-template-rows: 1fr; grid-template-areas: "map";
 }
 #workspace-shell[data-layout="bottom-split"] {
   grid-template-columns: 1.25fr 1fr;
@@ -188,8 +115,7 @@ body[data-theme="carolina"] {
   grid-template-areas: "map map" "directory discount";
 }
 #workspace-shell[data-layout="matrix-focus"] {
-  grid-template-columns: 1fr;
-  grid-template-rows: 225px 1fr;
+  grid-template-columns: 1fr; grid-template-rows: 225px 1fr;
   grid-template-areas: "map" "directory";
 }
 #directory-panel { grid-area: directory; }
@@ -208,43 +134,25 @@ body[data-theme="carolina"] {
 @media print {
   body * { visibility: hidden; }
   #printable-card-area, #printable-card-area * { visibility: visible; }
-  #printable-card-area {
-    position: fixed;
-    left: 50%;
-    top: 22%;
-    transform: translate(-50%, -22%);
-    width: 450px;
-    box-shadow: none !important;
-  }
+  #printable-card-area { position: fixed; left: 50%; top: 22%; transform: translate(-50%, -22%); width: 450px; box-shadow: none !important; }
 }
 
 /* ================================================================
-   UNIVERSAL PAGE SCROLL OVERRIDE
-   Forces page scroll across Left, Right, HUD, Bottom, Matrix, Directory
+   PAGE SCROLL + PRESET LAYOUT SUPPORT
+   Presets work (grid intact); page scrolls in every mode.
    ================================================================ */
 html, body {
   height: auto !important;
   min-height: 100% !important;
   overflow-y: auto !important;
   overflow-x: hidden !important;
-  position: static !important;
 }
 body {
   display: block !important;
   height: auto !important;
   min-height: 100vh !important;
-  overflow-y: auto !important;
 }
-#workspace-shell,
-#workspace-shell[data-layout="left-split"],
-#workspace-shell[data-layout="right-split"],
-#workspace-shell[data-layout="fullscreen-hud"],
-#workspace-shell[data-layout="bottom-split"],
-#workspace-shell[data-layout="matrix-focus"] {
-  display: block !important;
-  grid-template-columns: none !important;
-  grid-template-rows: none !important;
-  grid-template-areas: none !important;
+#workspace-shell {
   height: auto !important;
   min-height: 0 !important;
   overflow: visible !important;
@@ -252,23 +160,13 @@ body {
 #directory-panel,
 #map-panel,
 #discount-panel {
-  position: static !important;
-  display: block !important;
-  width: 100% !important;
-  max-width: 100% !important;
   height: auto !important;
-  min-height: 0 !important;
   max-height: none !important;
   overflow: visible !important;
-  transform: none !important;
-  left: auto !important;
-  top: auto !important;
-  bottom: auto !important;
-  z-index: auto !important;
+  min-height: 0 !important;
 }
 #map-panel {
   min-height: 460px !important;
-  height: 70vh !important;
 }
 #drawer-pharmacy-list {
   overflow-y: visible !important;
@@ -284,10 +182,8 @@ body {
 }
 </style>
 </head>
-<!-- SCROLL FIX: removed flex flex-col h-screen -->
 <body data-theme="light" class="font-sans antialiased">
 
-<!-- TOP NAV -->
 <header id="app-header" class="themed-header border-b px-3 sm:px-4 py-2 flex flex-wrap items-center justify-between gap-2 shrink-0 z-30 shadow-md">
   <div class="flex items-center gap-2.5">
     <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400 to-blue-600 flex items-center justify-center shadow-inner shrink-0">
@@ -300,13 +196,9 @@ body {
     <div>
       <div class="flex items-center gap-2">
         <h1 class="text-sm sm:text-base font-extrabold tracking-tight leading-none">NC Rx Atlas</h1>
-        <span class="px-1.5 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[10px] font-bold">
-          100 COUNTIES &bull; 66 Rx
-        </span>
+        <span class="px-1.5 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[10px] font-bold">100 COUNTIES &bull; 66 Rx</span>
       </div>
-      <p id="header-subtitle" class="hidden sm:block text-[11px] opacity-75 mt-0.5">
-        North Carolina Statewide Pharmacy Inventory &amp; Drug Discount Card Map
-      </p>
+      <p id="header-subtitle" class="hidden sm:block text-[11px] opacity-75 mt-0.5">North Carolina Statewide Pharmacy Inventory &amp; Drug Discount Card Map</p>
     </div>
   </div>
   <div class="flex flex-wrap items-center gap-2 flex-1 justify-center max-w-2xl">
@@ -337,9 +229,7 @@ body {
     </div>
     <button id="toggle-sidebar-btn" type="button" title="Toggle Pharmacy Directory Panel" class="px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold transition cursor-pointer">Directory</button>
     <button id="open-settings-btn" type="button" class="px-3 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-extrabold shadow-sm flex items-center gap-1.5 transition cursor-pointer">
-      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-        <path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
-      </svg>
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" /></svg>
       <span>Customize Layout</span>
     </button>
   </div>
@@ -350,10 +240,8 @@ body {
   <button type="button" onclick="openSettingsDrawer()" class="px-2.5 py-0.5 rounded-full bg-sky-400 text-slate-950 text-[11px] font-extrabold cursor-pointer">Layout &amp; Settings</button>
 </div>
 
-<!-- WORKSPACE -->
 <main id="workspace-shell" data-layout="left-split">
 
-  <!-- DIRECTORY -->
   <aside id="directory-panel" class="themed-surface flex flex-col min-h-0 overflow-hidden">
     <div class="themed-surface-alt px-3.5 py-2.5 border-b flex items-center justify-between gap-2 shrink-0">
       <div class="min-w-0">
@@ -396,7 +284,6 @@ body {
     <div id="drawer-pharmacy-list" class="flex-1 overflow-y-auto p-3 space-y-2.5"></div>
   </aside>
 
-  <!-- MAP -->
   <section id="map-panel" class="relative min-h-0 overflow-hidden flex flex-col">
     <div id="map-viewport" class="relative flex-1 w-full h-full overflow-hidden">
       <div class="absolute top-3 left-3 right-3 z-20 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
@@ -461,7 +348,6 @@ body {
     <div id="map-hover-tooltip" class="fixed z-40 hidden pointer-events-none bg-slate-950/95 text-white px-3 py-2 rounded-xl shadow-xl border border-white/15 backdrop-blur-md max-w-[255px]"></div>
   </section>
 
-  <!-- DISCOUNT RIBBON -->
   <section id="discount-panel" class="themed-surface px-3.5 py-2.5 shrink-0 flex flex-col gap-2 overflow-y-auto">
     <div class="flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2">
@@ -475,7 +361,6 @@ body {
 
 </main>
 
-<!-- SETTINGS DRAWER -->
 <div id="settings-drawer-backdrop" class="fixed inset-0 z-50 hidden items-center justify-end bg-slate-950/65 backdrop-blur-sm">
   <div class="themed-surface w-full max-w-md h-full flex flex-col shadow-2xl border-l overflow-hidden">
     <div class="themed-header px-5 py-4 flex items-center justify-between shrink-0">
@@ -507,18 +392,15 @@ body {
           <label class="flex items-center justify-between gap-2"><span class="font-bold">Pharmacy Directory</span>
             <select id="set-dir-pos" class="themed-surface-alt border rounded-xl px-2.5 py-1.5 font-bold cursor-pointer">
               <option value="left">Docked Left</option><option value="right">Docked Right</option><option value="bottom">Docked Bottom</option><option value="hud">Floating HUD</option><option value="hidden">Hidden</option>
-            </select>
-          </label>
+            </select></label>
           <label class="flex items-center justify-between gap-2"><span class="font-bold">Discount Cards Panel</span>
             <select id="set-disc-pos" class="themed-surface-alt border rounded-xl px-2.5 py-1.5 font-bold cursor-pointer">
               <option value="bottom">Bottom Ribbon</option><option value="hud">Floating Bottom HUD</option><option value="hidden">Hidden</option>
-            </select>
-          </label>
+            </select></label>
           <label class="flex items-center justify-between gap-2"><span class="font-bold">Top Navigation Bar</span>
             <select id="set-header-style" class="themed-surface-alt border rounded-xl px-2.5 py-1.5 font-bold cursor-pointer">
               <option value="full">Full Header</option><option value="compact">Compact Header</option><option value="minimal">Minimal Floating Pill</option>
-            </select>
-          </label>
+            </select></label>
         </div>
       </section>
       <section class="space-y-2.5">
@@ -541,8 +423,7 @@ body {
         <label class="flex items-center justify-between gap-2"><span class="font-bold">County Color Mode</span>
           <select id="set-map-mode" class="themed-surface-alt border rounded-xl px-2.5 py-1.5 font-bold cursor-pointer">
             <option value="stock">Stock Availability Heatmap</option><option value="price">Lowest Discount Price</option><option value="region">NC Geographic Regions</option><option value="blueprint">Clean Blueprint</option>
-          </select>
-        </label>
+          </select></label>
         <div class="grid grid-cols-2 gap-2 pt-1 font-semibold">
           <label class="inline-flex items-center gap-2 cursor-pointer"><input id="tog-choropleth" type="checkbox" checked class="accent-sky-600" /><span>County Shading</span></label>
           <label class="inline-flex items-center gap-2 cursor-pointer"><input id="tog-pins" type="checkbox" checked class="accent-sky-600" /><span>Pharmacy Pins</span></label>
@@ -558,13 +439,11 @@ body {
           <label class="space-y-1"><span class="font-bold block">Color Theme</span>
             <select id="set-theme" class="w-full themed-surface-alt border rounded-xl px-2.5 py-1.5 font-bold cursor-pointer">
               <option value="light">Clinical Light</option><option value="dark">Midnight Dark</option><option value="contrast">High-Contrast Civic</option><option value="carolina">Carolina Blue &amp; Navy</option>
-            </select>
-          </label>
+            </select></label>
           <label class="space-y-1"><span class="font-bold block">Pharmacy Card Density</span>
             <select id="set-density" class="w-full themed-surface-alt border rounded-xl px-2.5 py-1.5 font-bold cursor-pointer">
               <option value="compact">Compact</option><option value="comfortable" selected>Comfortable</option><option value="expanded">Expanded (All 7 Prices)</option>
-            </select>
-          </label>
+            </select></label>
         </div>
         <div>
           <span class="font-bold block mb-1">Interface Font Scale</span>
@@ -588,7 +467,6 @@ body {
   </div>
 </div>
 
-<!-- PHARMACY MODAL -->
 <div id="pharmacy-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-3 sm:p-5">
   <div class="themed-surface rounded-2xl max-w-5xl w-full max-h-[90vh] flex flex-col shadow-2xl border overflow-hidden">
     <div class="themed-header px-5 py-4 flex items-start justify-between gap-4 shrink-0">
@@ -632,7 +510,6 @@ body {
   </div>
 </div>
 
-<!-- DISCOUNT HUB MODAL -->
 <div id="discount-hub-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-3 sm:p-5">
   <div class="themed-surface rounded-2xl max-w-4xl w-full max-h-[92vh] flex flex-col shadow-2xl border overflow-hidden">
     <div class="themed-header px-5 py-4 flex items-center justify-between shrink-0">
@@ -762,6 +639,7 @@ const MEDICATIONS = [
   { id: 'tamsulosin', name: 'Tamsulosin 0.4mg', qty: '30 caps', cat: 'Thyroid, Urology & Eye Care', retail: 49.20, ncCard: 10.60, goodRx: 9.55, singleCare: 10.15, optum: 11.10, wellRx: 10.85, medAssist: true },
   { id: 'latanoprost', name: 'Latanoprost 0.005% Eye Drops', qty: '2.5mL bottle', cat: 'Thyroid, Urology & Eye Care', retail: 58.40, ncCard: 12.70, goodRx: 11.45, singleCare: 12.15, optum: 13.25, wellRx: 12.95, medAssist: true }
 ];
+
 const CARD_META = {
   ncCard: { label: 'NC Drug Card', short: 'NC Card', badge: 'Statewide Free' },
   goodRx: { label: 'GoodRx', short: 'GoodRx', badge: 'Retail Coupon' },
@@ -771,6 +649,7 @@ const CARD_META = {
   medAssist: { label: 'NC MedAssist ($0 Eligible)', short: 'MedAssist', badge: 'Uninsured Free' },
   retail: { label: 'Retail Cash', short: 'Retail', badge: 'No Card' }
 };
+
 const PRESET_NAMES = {
   'left-split': 'Classic Left Split',
   'right-split': 'Right-Handed Split',
@@ -778,26 +657,15 @@ const PRESET_NAMES = {
   'bottom-split': 'Bottom Dock / Split',
   'matrix-focus': 'Data & Price Matrix Focus'
 };
+
 const DEFAULT_LAYOUT_CONFIG = {
-  preset: 'left-split',
-  dirPos: 'left',
-  discPos: 'bottom',
-  headerStyle: 'full',
-  sidebarWidth: 410,
-  bottomHeight: 250,
-  pinScale: 1.0,
-  mapMode: 'stock',
-  showChoropleth: true,
-  showPins: true,
-  showLabels: true,
-  showLegend: true,
-  showCompass: true,
-  showScale: true,
-  theme: 'light',
-  density: 'comfortable',
-  fontScale: 1.0
+  preset: 'left-split', dirPos: 'left', discPos: 'bottom', headerStyle: 'full',
+  sidebarWidth: 410, bottomHeight: 250, pinScale: 1.0, mapMode: 'stock',
+  showChoropleth: true, showPins: true, showLabels: true, showLegend: true,
+  showCompass: true, showScale: true, theme: 'light', density: 'comfortable', fontScale: 1.0
 };
 const STORAGE_KEY = 'nc_rx_map_workspace_config_v1';
+
 function loadSavedLayoutConfig() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -807,24 +675,15 @@ function loadSavedLayoutConfig() {
     return { ...DEFAULT_LAYOUT_CONFIG };
   }
 }
+
 const state = {
-  selectedMedId: 'lisinopril',
-  selectedCardKey: 'ncCard',
-  selectedCountyFips: '37183',
-  searchQuery: '',
-  sortBy: 'price-asc',
+  selectedMedId: 'lisinopril', selectedCardKey: 'ncCard', selectedCountyFips: '37183',
+  searchQuery: '', sortBy: 'price-asc',
   allowedTypes: new Set(['Chain', 'Grocery', 'Independent', 'Hospital/Clinic']),
-  stockMode: 'ALL',
-  layout: loadSavedLayoutConfig(),
-  hudDirMinimized: false,
-  tx: 0,
-  ty: 0,
-  scale: 1,
-  isDragging: false,
-  dragStartX: 0,
-  dragStartY: 0,
-  dragMoved: false
+  stockMode: 'ALL', layout: loadSavedLayoutConfig(), hudDirMinimized: false,
+  tx: 0, ty: 0, scale: 1, isDragging: false, dragStartX: 0, dragStartY: 0, dragMoved: false
 };
+
 function applyWorkspaceLayout(persist = true) {
   const cfg = state.layout;
   const root = document.documentElement;
@@ -930,37 +789,33 @@ function applyWorkspaceLayout(persist = true) {
   document.getElementById('tog-scale').checked = cfg.showScale;
   document.getElementById('set-theme').value = cfg.theme;
   document.getElementById('set-density').value = cfg.density;
-  if (persist) {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(cfg));
-    } catch (e) {}
-  }
+  if (persist) { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(cfg)); } catch (e) {} }
+  syncStockModeButtons();
   renderSidebarDrawer();
   renderDiscountCardsRibbon();
   refreshAtlasMap();
 }
+
+function syncStockModeButtons() {
+  document.querySelectorAll('.stock-mode-btn').forEach(b => {
+    const active = b.getAttribute('data-stock-mode') === state.stockMode;
+    b.classList.toggle('themed-surface', active);
+    b.classList.toggle('shadow-sm', active);
+    b.classList.toggle('themed-muted', !active);
+  });
+}
+
 function applyLayoutPreset(presetKey) {
   state.layout.preset = presetKey;
   state.hudDirMinimized = false;
-  if (presetKey === 'left-split') {
-    state.layout.dirPos = 'left';
-    state.layout.discPos = 'bottom';
-  } else if (presetKey === 'right-split') {
-    state.layout.dirPos = 'right';
-    state.layout.discPos = 'bottom';
-  } else if (presetKey === 'fullscreen-hud') {
-    state.layout.dirPos = 'hud';
-    state.layout.discPos = 'hud';
-  } else if (presetKey === 'bottom-split') {
-    state.layout.dirPos = 'bottom';
-    state.layout.discPos = 'bottom';
-  } else if (presetKey === 'matrix-focus') {
-    state.layout.dirPos = 'left';
-    state.layout.discPos = 'hidden';
-    state.layout.density = 'expanded';
-  }
+  if (presetKey === 'left-split') { state.layout.dirPos = 'left'; state.layout.discPos = 'bottom'; }
+  else if (presetKey === 'right-split') { state.layout.dirPos = 'right'; state.layout.discPos = 'bottom'; }
+  else if (presetKey === 'fullscreen-hud') { state.layout.dirPos = 'hud'; state.layout.discPos = 'hud'; }
+  else if (presetKey === 'bottom-split') { state.layout.dirPos = 'bottom'; state.layout.discPos = 'bottom'; }
+  else if (presetKey === 'matrix-focus') { state.layout.dirPos = 'left'; state.layout.discPos = 'hidden'; state.layout.density = 'expanded'; }
   applyWorkspaceLayout(true);
 }
+
 const NC_COUNTIES = [
   { fips: '37001', name: 'Alamance', seat: 'Graham', region: 'Piedmont', lat: 36.043, lng: -79.399, tier: 'urban' },
   { fips: '37003', name: 'Alexander', seat: 'Taylorsville', region: 'Piedmont', lat: 35.922, lng: -81.177, tier: 'rural' },
@@ -1063,8 +918,10 @@ const NC_COUNTIES = [
   { fips: '37197', name: 'Yadkin', seat: 'Yadkinville', region: 'Piedmont', lat: 36.161, lng: -80.663, tier: 'rural' },
   { fips: '37199', name: 'Yancey', seat: 'Burnsville', region: 'Mountain', lat: 35.901, lng: -82.311, tier: 'rural' }
 ];
+
 const LON_MIN = -84.42, LON_MAX = -75.38, LAT_MIN = 33.78, LAT_MAX = 36.64;
 const COS_LAT = Math.cos((35.3 * Math.PI) / 180);
+
 function projectGeo(lng, lat) {
   const spanX = (LON_MAX - LON_MIN) * COS_LAT;
   const spanY = LAT_MAX - LAT_MIN;
@@ -1077,6 +934,7 @@ function projectGeo(lng, lat) {
   const y = offsetY + (LAT_MAX - lat) * scale;
   return [Number(x.toFixed(2)), Number(y.toFixed(2))];
 }
+
 const NC_STATE_GEO_RING = [
   [-81.68, 36.58], [-80.50, 36.56], [-79.50, 36.55], [-78.50, 36.55], [-77.50, 36.55],
   [-76.50, 36.55], [-75.86, 36.55], [-75.76, 36.22], [-75.63, 35.95], [-75.48, 35.75],
@@ -1090,17 +948,18 @@ const NC_STATE_GEO_RING = [
   [-82.12, 36.14], [-81.92, 36.28], [-81.72, 36.42], [-81.68, 36.58]
 ];
 const NC_STATE_SVG_POLY = NC_STATE_GEO_RING.map(([lng, lat]) => projectGeo(lng, lat));
+
 function polyToSvgPath(pts) {
   if (!pts || pts.length === 0) return '';
   return pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p[0]},${p[1]}`).join(' ') + ' Z';
 }
+
 function clipPolygonAgainstBisector(subjectPoly, ax, ay, bx, by) {
   const nx = bx - ax, ny = by - ay;
   const c = (bx * bx + by * by - ax * ax - ay * ay) / 2;
   const isInside = p => nx * p[0] + ny * p[1] <= c;
   const intersect = (p1, p2) => {
-    const d1 = nx * p1[0] + ny * p1[1] - c;
-    const d2 = nx * p2[0] + ny * p2[1] - c;
+    const d1 = nx * p1[0] + ny * p1[1] - c, d2 = nx * p2[0] + ny * p2[1] - c;
     const denom = d1 - d2;
     if (Math.abs(denom) < 1e-9) return p1;
     const t = d1 / denom;
@@ -1113,17 +972,13 @@ function clipPolygonAgainstBisector(subjectPoly, ax, ay, bx, by) {
   for (let i = 0; i < subjectPoly.length; i++) {
     const curr = subjectPoly[i];
     const prev = subjectPoly[(i + subjectPoly.length - 1) % subjectPoly.length];
-    const currIn = isInside(curr);
-    const prevIn = isInside(prev);
-    if (currIn) {
-      if (!prevIn) output.push(intersect(prev, curr));
-      output.push(curr);
-    } else if (prevIn) {
-      output.push(intersect(prev, curr));
-    }
+    const currIn = isInside(curr), prevIn = isInside(prev);
+    if (currIn) { if (!prevIn) output.push(intersect(prev, curr)); output.push(curr); }
+    else if (prevIn) { output.push(intersect(prev, curr)); }
   }
   return output;
 }
+
 function computeAll100CountyPolygons() {
   const projectedCenters = NC_COUNTIES.map(c => {
     const [x, y] = projectGeo(c.lng, c.lat);
@@ -1135,29 +990,26 @@ function computeAll100CountyPolygons() {
     for (let idxB = 0; idxB < projectedCenters.length; idxB++) {
       if (idxA === idxB) continue;
       const countyB = projectedCenters[idxB];
-      const dx = countyB.x - countyA.x;
-      const dy = countyB.y - countyA.y;
+      const dx = countyB.x - countyA.x, dy = countyB.y - countyA.y;
       if (dx * dx + dy * dy > 260 * 260) continue;
       cell = clipPolygonAgainstBisector(cell, countyA.x, countyA.y, countyB.x, countyB.y);
       if (cell.length < 3) break;
     }
-    results[countyA.fips] = {
-      ...countyA,
-      polygon: cell,
-      pathData: polyToSvgPath(cell)
-    };
+    const safeX = Number.isFinite(countyA.x) ? countyA.x : 580;
+    const safeY = Number.isFinite(countyA.y) ? countyA.y : 270;
+    results[countyA.fips] = { ...countyA, x: safeX, y: safeY, polygon: cell, pathData: polyToSvgPath(cell) };
   });
   return results;
 }
+
 const COUNTY_SHAPES = computeAll100CountyPolygons();
+
 function hashString(str) {
   let h = 2166136261;
-  for (let i = 0; i < str.length; i++) {
-    h ^= str.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
   return h >>> 0;
 }
+
 const COUNTY_TOWNS = {
   Wake: ['Raleigh', 'Cary', 'Apex', 'Wake Forest', 'Holly Springs', 'Garner', 'Fuquay-Varina'],
   Mecklenburg: ['Charlotte', 'Huntersville', 'Matthews', 'Mint Hill', 'Cornelius', 'Pineville'],
@@ -1179,11 +1031,13 @@ const COUNTY_TOWNS = {
   Orange: ['Chapel Hill', 'Hillsborough', 'Carrboro'],
   Brunswick: ['Leland', 'Shallotte', 'Southport', 'Oak Island']
 };
+
 const STREETS = [
   'Main St', 'Market St', 'Church St', 'NC-54 Hwy', 'US-70 Hwy',
   'Capital Blvd', 'Tryon St', 'Elm St', 'Franklin St', 'Trade St',
   'Medical Park Dr', 'Hospital Rd', 'Heritage Blvd', 'Parkway Plaza'
 ];
+
 function getRegionalHospitalName(county) {
   if (['Wake', 'Johnston', 'Harnett'].includes(county.name)) return 'WakeMed Outpatient Pharmacy';
   if (['Orange', 'Chatham', 'Lee', 'Nash', 'Wayne', 'Caldwell', 'Henderson'].includes(county.name)) return 'UNC Health Pharmacy';
@@ -1194,6 +1048,7 @@ function getRegionalHospitalName(county) {
   if (['Pitt', 'Beaufort', 'Craven', 'Duplin', 'Edgecombe', 'Hertford', 'Bertie'].includes(county.name)) return 'ECU Health Pharmacy';
   return `${county.name} Regional Medical Rx`;
 }
+
 function generateStatewidePharmacies() {
   const list = [];
   let idCounter = 1;
@@ -1221,8 +1076,7 @@ function generateStatewidePharmacies() {
       const street = STREETS[(seed >> 4) % STREETS.length];
       const areaCode = county.region === 'Mountain' ? '828' : (county.region === 'Coastal Plain' ? '252' : '919');
       const phone = `(${areaCode}) 555-${String(1000 + (seed % 8999)).padStart(4, '0')}`;
-      let px = shape.x;
-      let py = shape.y;
+      let px = shape.x, py = shape.y;
       if (shape.polygon && shape.polygon.length >= 3) {
         const v = shape.polygon[i % shape.polygon.length];
         const blend = 0.22 + ((seed % 32) / 100);
@@ -1235,13 +1089,8 @@ function generateStatewidePharmacies() {
         const roll = mSeed % 100;
         let status = 'In Stock';
         let units = 16 + (mSeed % 88);
-        if (roll < 15) {
-          status = 'Out of Stock';
-          units = 0;
-        } else if (roll < 36) {
-          status = 'Low Stock';
-          units = 2 + (mSeed % 10);
-        }
+        if (roll < 15) { status = 'Out of Stock'; units = 0; }
+        else if (roll < 36) { status = 'Low Stock'; units = 2 + (mSeed % 10); }
         const minsAgo = 4 + (mSeed % 52);
         const variance = 0.94 + ((mSeed >> 5) % 14) / 100;
         const factor = tpl.factor * variance;
@@ -1259,44 +1108,35 @@ function generateStatewidePharmacies() {
         };
       });
       list.push({
-        id: `pharm-${idCounter++}`,
-        countyFips: county.fips,
-        countyName: county.name,
-        region: county.region,
-        name: tpl.name,
-        type: tpl.type,
-        hours: tpl.hours,
-        town,
-        address: `${streetNum} ${street}, ${town}, NC`,
-        phone,
-        px,
-        py,
-        inventory
+        id: `pharm-${idCounter++}`, countyFips: county.fips, countyName: county.name,
+        region: county.region, name: tpl.name, type: tpl.type, hours: tpl.hours, town,
+        address: `${streetNum} ${street}, ${town}, NC`, phone, px, py, inventory
       });
     }
   });
   return list;
 }
+
 const ALL_PHARMACIES = generateStatewidePharmacies();
+
 function getPriceForSelectedCard(item) {
   if (state.selectedCardKey === 'medAssist') {
     return item.medAssist !== null ? 0.00 : item.ncCard;
   }
   return item[state.selectedCardKey];
 }
+
 function formatCardPrice(item, cardKey = state.selectedCardKey) {
   if (cardKey === 'medAssist') {
-    return item.medAssist !== null ? '$0.00' : `$${item.ncCard.toFixed(2)}`;
+    return item.medAssist !== null ? '$0.00' : 'Not Covered';
   }
   return `$${item[cardKey].toFixed(2)}`;
 }
+
 function getCountyStats(countyFips) {
   const medId = state.selectedMedId;
   const pharms = ALL_PHARMACIES.filter(p => p.countyFips === countyFips);
-  let inStock = 0;
-  let lowStock = 0;
-  let outStock = 0;
-  let lowestPrice = Infinity;
+  let inStock = 0, lowStock = 0, outStock = 0, lowestPrice = Infinity;
   pharms.forEach(p => {
     const item = p.inventory[medId];
     if (item.status === 'In Stock') inStock++;
@@ -1307,6 +1147,7 @@ function getCountyStats(countyFips) {
   });
   return { total: pharms.length, inStock, lowStock, outStock, lowestPrice };
 }
+
 function buildInitialSvgAtlas() {
   const statePathData = polyToSvgPath(NC_STATE_SVG_POLY);
   document.getElementById('nc-clip-path-shape').setAttribute('d', statePathData);
@@ -1323,14 +1164,12 @@ function buildInitialSvgAtlas() {
     path.setAttribute('d', shape.pathData);
     path.setAttribute('data-fips', county.fips);
     path.setAttribute('class', 'nc-county-poly');
+    path.setAttribute('role', 'button');
+    path.setAttribute('aria-label', `${county.name} County`);
     path.addEventListener('mouseenter', e => showCountyTooltip(e, county.fips));
     path.addEventListener('mousemove', e => moveTooltip(e));
     path.addEventListener('mouseleave', hideTooltip);
-    path.addEventListener('click', () => {
-      if (!state.dragMoved) {
-        selectCounty(county.fips, true);
-      }
-    });
+    path.addEventListener('click', () => { if (!state.dragMoved) selectCounty(county.fips, true); });
     countiesLayer.appendChild(path);
     const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
     text.setAttribute('x', shape.x);
@@ -1346,6 +1185,7 @@ function buildInitialSvgAtlas() {
   });
   refreshAtlasMap();
 }
+
 function refreshAtlasMap() {
   const med = MEDICATIONS.find(m => m.id === state.selectedMedId);
   const cardInfo = CARD_META[state.selectedCardKey];
@@ -1403,10 +1243,7 @@ function refreshAtlasMap() {
   const pinsLayer = document.getElementById('nc-pins-layer');
   pinsLayer.innerHTML = '';
   pinsLayer.style.display = cfg.showPins ? 'block' : 'none';
-  let totalInStock = 0;
-  let totalLowStock = 0;
-  let totalOutStock = 0;
-  let statewideLowest = Infinity;
+  let totalInStock = 0, totalLowStock = 0, totalOutStock = 0, statewideLowest = Infinity;
   ALL_PHARMACIES.forEach(pharm => {
     if (!state.allowedTypes.has(pharm.type)) return;
     const item = pharm.inventory[med.id];
@@ -1416,46 +1253,32 @@ function refreshAtlasMap() {
     else if (item.status === 'Low Stock') totalLowStock++;
     else totalOutStock++;
     const activePr = getPriceForSelectedCard(item);
-    if (item.status !== 'Out of Stock' && activePr < statewideLowest) {
-      statewideLowest = activePr;
-    }
+    if (item.status !== 'Out of Stock' && activePr < statewideLowest) statewideLowest = activePr;
     const isCountySelected = state.selectedCountyFips === 'ALL' || pharm.countyFips === state.selectedCountyFips;
     const pinColor = item.status === 'In Stock' ? '#10b981' : item.status === 'Low Stock' ? '#f59e0b' : '#ef4444';
     const baseR = isCountySelected && state.selectedCountyFips !== 'ALL' ? 4.3 : 2.7;
     const r = Number((baseR * cfg.pinScale).toFixed(2));
     const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
     g.setAttribute('class', 'pharm-pin-group');
+    g.setAttribute('role', 'button');
+    g.setAttribute('aria-label', `${pharm.name}, ${item.status}`);
     if (isCountySelected && state.selectedCountyFips !== 'ALL' && item.status === 'In Stock') {
       const pulse = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      pulse.setAttribute('cx', pharm.px);
-      pulse.setAttribute('cy', pharm.py);
-      pulse.setAttribute('r', r + 1.5);
-      pulse.setAttribute('fill', pinColor);
-      pulse.setAttribute('class', 'selected-pulse');
+      pulse.setAttribute('cx', pharm.px); pulse.setAttribute('cy', pharm.py); pulse.setAttribute('r', r + 1.5);
+      pulse.setAttribute('fill', pinColor); pulse.setAttribute('class', 'selected-pulse');
       g.appendChild(pulse);
     }
     const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-    circle.setAttribute('cx', pharm.px);
-    circle.setAttribute('cy', pharm.py);
-    circle.setAttribute('r', r);
-    circle.setAttribute('fill', pinColor);
-    circle.setAttribute('stroke', '#ffffff');
+    circle.setAttribute('cx', pharm.px); circle.setAttribute('cy', pharm.py); circle.setAttribute('r', r);
+    circle.setAttribute('fill', pinColor); circle.setAttribute('stroke', '#ffffff');
     circle.setAttribute('stroke-width', isCountySelected ? '1.2' : '0.7');
     circle.setAttribute('opacity', isCountySelected ? '1' : '0.75');
     circle.setAttribute('class', 'pin-core');
     g.appendChild(circle);
-    g.addEventListener('mouseenter', e => {
-      e.stopPropagation();
-      showPharmacyTooltip(e, pharm);
-    });
+    g.addEventListener('mouseenter', e => { e.stopPropagation(); showPharmacyTooltip(e, pharm); });
     g.addEventListener('mousemove', e => moveTooltip(e));
     g.addEventListener('mouseleave', hideTooltip);
-    g.addEventListener('click', e => {
-      e.stopPropagation();
-      if (!state.dragMoved) {
-        openPharmacyModal(pharm.id);
-      }
-    });
+    g.addEventListener('click', e => { e.stopPropagation(); if (!state.dragMoved) openPharmacyModal(pharm.id); });
     pinsLayer.appendChild(g);
   });
   document.getElementById('hud-med-name').textContent = `${med.name} (${med.qty})`;
@@ -1465,6 +1288,7 @@ function refreshAtlasMap() {
   const displayLowest = Number.isFinite(statewideLowest) ? `$${statewideLowest.toFixed(2)}` : 'N/A';
   document.getElementById('hud-lowest-price').textContent = `${displayLowest} (${cardInfo.short})`;
 }
+
 function applyMapTransform(animate = false) {
   const group = document.getElementById('map-transform-group');
   group.style.transition = animate ? 'transform 0.45s cubic-bezier(0.22, 1, 0.36, 1)' : 'none';
@@ -1472,6 +1296,7 @@ function applyMapTransform(animate = false) {
   const miles = Math.round(100 / state.scale);
   document.getElementById('scale-bar-label').textContent = `${miles} Mile${miles === 1 ? '' : 's'}`;
 }
+
 function zoomAtPoint(factor, centerX = 580, centerY = 270) {
   const nextScale = Math.min(7.5, Math.max(0.85, state.scale * factor));
   const actualFactor = nextScale / state.scale;
@@ -1480,14 +1305,9 @@ function zoomAtPoint(factor, centerX = 580, centerY = 270) {
   state.scale = nextScale;
   applyMapTransform(true);
 }
+
 function focusMapOnCounty(fips) {
-  if (fips === 'ALL') {
-    state.tx = 0;
-    state.ty = 0;
-    state.scale = 1;
-    applyMapTransform(true);
-    return;
-  }
+  if (fips === 'ALL') { state.tx = 0; state.ty = 0; state.scale = 1; applyMapTransform(true); return; }
   const shape = COUNTY_SHAPES[fips];
   if (!shape) return;
   const targetScale = 3.1;
@@ -1496,15 +1316,14 @@ function focusMapOnCounty(fips) {
   state.ty = 270 - shape.y * targetScale;
   applyMapTransform(true);
 }
+
 function initMapPanZoomListeners() {
   const viewport = document.getElementById('map-viewport');
   const svg = document.getElementById('nc-atlas-svg');
   viewport.addEventListener('mousedown', e => {
     if (e.target.closest('button, label, input, select')) return;
-    state.isDragging = true;
-    state.dragMoved = false;
-    state.dragStartX = e.clientX;
-    state.dragStartY = e.clientY;
+    state.isDragging = true; state.dragMoved = false;
+    state.dragStartX = e.clientX; state.dragStartY = e.clientY;
   });
   window.addEventListener('mousemove', e => {
     if (!state.isDragging) return;
@@ -1512,19 +1331,14 @@ function initMapPanZoomListeners() {
     const dy = e.clientY - state.dragStartY;
     if (Math.abs(dx) > 3 || Math.abs(dy) > 3) state.dragMoved = true;
     const rect = svg.getBoundingClientRect();
-    const scaleX = 1160 / rect.width;
-    const scaleY = 540 / rect.height;
-    state.tx += dx * scaleX;
-    state.ty += dy * scaleY;
-    state.dragStartX = e.clientX;
-    state.dragStartY = e.clientY;
+    const scaleX = 1160 / rect.width, scaleY = 540 / rect.height;
+    state.tx += dx * scaleX; state.ty += dy * scaleY;
+    state.dragStartX = e.clientX; state.dragStartY = e.clientY;
     applyMapTransform(false);
   });
   window.addEventListener('mouseup', () => {
     state.isDragging = false;
-    setTimeout(() => {
-      state.dragMoved = false;
-    }, 40);
+    setTimeout(() => { state.dragMoved = false; }, 40);
   });
   viewport.addEventListener('wheel', e => {
     e.preventDefault();
@@ -1538,6 +1352,7 @@ function initMapPanZoomListeners() {
   document.getElementById('zoom-out-btn').addEventListener('click', () => zoomAtPoint(0.74));
   document.getElementById('zoom-fit-btn').addEventListener('click', () => focusMapOnCounty('ALL'));
 }
+
 function showCountyTooltip(e, fips) {
   const county = NC_COUNTIES.find(c => c.fips === fips);
   if (!county) return;
@@ -1557,6 +1372,7 @@ function showCountyTooltip(e, fips) {
   tip.classList.remove('hidden');
   moveTooltip(e);
 }
+
 function showPharmacyTooltip(e, pharm) {
   const item = pharm.inventory[state.selectedMedId];
   const cardInfo = CARD_META[state.selectedCardKey];
@@ -1574,19 +1390,21 @@ function showPharmacyTooltip(e, pharm) {
   tip.classList.remove('hidden');
   moveTooltip(e);
 }
+
 function moveTooltip(e) {
   const tip = document.getElementById('map-hover-tooltip');
   const pad = 14;
-  let left = e.clientX + pad;
-  let top = e.clientY + pad;
+  let left = e.clientX + pad, top = e.clientY + pad;
   if (left + 255 > window.innerWidth) left = e.clientX - 260;
   if (top + 115 > window.innerHeight) top = e.clientY - 115;
   tip.style.left = `${left}px`;
   tip.style.top = `${top}px`;
 }
+
 function hideTooltip() {
   document.getElementById('map-hover-tooltip').classList.add('hidden');
 }
+
 function populateSelectors() {
   const medSelect = document.getElementById('top-med-select');
   const categories = [...new Set(MEDICATIONS.map(m => m.cat))];
@@ -1602,17 +1420,14 @@ function populateSelectors() {
       categories.map(cat => `<option value="${cat}">${cat}</option>`).join('');
   }
   const medCountLabel = document.getElementById('pmodal-med-count-label');
-  if (medCountLabel) {
-    medCountLabel.textContent = `${MEDICATIONS.length}-medication stock levels`;
-  }
+  if (medCountLabel) medCountLabel.textContent = `${MEDICATIONS.length}-medication stock levels`;
   const countySelect = document.getElementById('sidebar-county-select');
   const options = [`<option value="ALL">All 100 NC Counties (${ALL_PHARMACIES.length})</option>`];
-  NC_COUNTIES.forEach(c => {
-    options.push(`<option value="${c.fips}">${c.name} County (${c.seat})</option>`);
-  });
+  NC_COUNTIES.forEach(c => options.push(`<option value="${c.fips}">${c.name} County (${c.seat})</option>`));
   countySelect.innerHTML = options.join('');
   countySelect.value = state.selectedCountyFips;
 }
+
 function renderSidebarDrawer() {
   const listEl = document.getElementById('drawer-pharmacy-list');
   const titleEl = document.getElementById('drawer-county-title');
@@ -1624,14 +1439,12 @@ function renderSidebarDrawer() {
   const density = state.layout.density;
   const isMatrix = state.layout.preset === 'matrix-focus';
   if (isMatrix) {
-    listEl.className = 'flex-1 overflow-y-auto p-3 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3 content-start';
+    listEl.className = 'p-3 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3 content-start';
   } else {
-    listEl.className = 'flex-1 overflow-y-auto p-3 space-y-2.5';
+    listEl.className = 'p-3 space-y-2.5';
   }
   const filtered = ALL_PHARMACIES.filter(p => {
-    if (!q && state.selectedCountyFips !== 'ALL' && p.countyFips !== state.selectedCountyFips) {
-      return false;
-    }
+    if (!q && state.selectedCountyFips !== 'ALL' && p.countyFips !== state.selectedCountyFips) return false;
     if (q) {
       const matchText = `${p.name} ${p.town} ${p.countyName} ${p.address}`.toLowerCase();
       if (!matchText.includes(q)) return false;
@@ -1642,14 +1455,9 @@ function renderSidebarDrawer() {
     if (state.stockMode === 'LOW_STOCK' && item.status !== 'Low Stock') return false;
     return true;
   }).sort((a, b) => {
-    const itemA = a.inventory[med.id];
-    const itemB = b.inventory[med.id];
-    if (state.sortBy === 'price-asc') {
-      return getPriceForSelectedCard(itemA) - getPriceForSelectedCard(itemB);
-    }
-    if (state.sortBy === 'stock-desc') {
-      return itemB.units - itemA.units;
-    }
+    const itemA = a.inventory[med.id], itemB = b.inventory[med.id];
+    if (state.sortBy === 'price-asc') return getPriceForSelectedCard(itemA) - getPriceForSelectedCard(itemB);
+    if (state.sortBy === 'stock-desc') return itemB.units - itemA.units;
     return a.name.localeCompare(b.name);
   });
   if (q) {
@@ -1659,7 +1467,7 @@ function renderSidebarDrawer() {
   } else if (state.selectedCountyFips === 'ALL') {
     titleEl.textContent = 'All 100 NC Counties';
     regionBadge.textContent = 'Statewide';
-    summaryEl.textContent = `${med.name} • Top ${Math.min(filtered.length, 60)} of ${filtered.length}`;
+    summaryEl.textContent = `${med.name} • ${filtered.length} pharmacies statewide`;
   } else {
     const county = NC_COUNTIES.find(c => c.fips === state.selectedCountyFips);
     titleEl.textContent = `${county.name} County`;
@@ -1674,8 +1482,7 @@ function renderSidebarDrawer() {
       </div>`;
     return;
   }
-  const slice = filtered.slice(0, 60);
-  listEl.innerHTML = slice.map(pharm => {
+  listEl.innerHTML = filtered.map(pharm => {
     const item = pharm.inventory[med.id];
     const activePriceStr = formatCardPrice(item);
     const stockBadge = item.status === 'In Stock'
@@ -1728,6 +1535,7 @@ function renderSidebarDrawer() {
       </article>`;
   }).join('');
 }
+
 function renderDiscountCardsRibbon() {
   const strip = document.getElementById('discount-cards-strip');
   const med = MEDICATIONS.find(m => m.id === state.selectedMedId);
@@ -1758,6 +1566,7 @@ function renderDiscountCardsRibbon() {
       </button>`;
   }).join('');
 }
+
 window.selectActiveDiscountCard = function (cardKey) {
   state.selectedCardKey = cardKey;
   document.getElementById('top-card-select').value = cardKey;
@@ -1765,6 +1574,7 @@ window.selectActiveDiscountCard = function (cardKey) {
   renderDiscountCardsRibbon();
   refreshAtlasMap();
 };
+
 function selectCounty(fips, shouldZoom = true) {
   state.selectedCountyFips = fips;
   document.getElementById('sidebar-county-select').value = fips;
@@ -1772,6 +1582,7 @@ function selectCounty(fips, shouldZoom = true) {
   refreshAtlasMap();
   if (shouldZoom) focusMapOnCounty(fips);
 }
+
 window.openSettingsDrawer = function () {
   const backdrop = document.getElementById('settings-drawer-backdrop');
   backdrop.classList.remove('hidden');
@@ -1782,6 +1593,7 @@ function closeSettingsDrawer() {
   backdrop.classList.add('hidden');
   backdrop.classList.remove('flex');
 }
+
 let activeModalPharmId = null;
 function renderPharmacyModalRows() {
   const pharm = ALL_PHARMACIES.find(p => p.id === activeModalPharmId);
@@ -1795,10 +1607,7 @@ function renderPharmacyModalRows() {
   });
   const tbody = document.getElementById('pmodal-tbody');
   if (filteredMeds.length === 0) {
-    tbody.innerHTML = `
-      <tr><td colspan="9" class="py-6 px-4 text-center text-xs themed-muted">
-        No medications match your filter. Clear search or choose "All Categories".
-      </td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="9" class="py-6 px-4 text-center text-xs themed-muted">No medications match your filter. Clear search or choose "All Categories".</td></tr>`;
     return;
   }
   tbody.innerHTML = filteredMeds.map(med => {
@@ -1818,12 +1627,11 @@ function renderPharmacyModalRows() {
         <td class="py-2 px-3 font-mono font-semibold text-purple-700 dark:text-purple-300">$${item.singleCare.toFixed(2)}</td>
         <td class="py-2 px-3 font-mono font-semibold text-orange-700 dark:text-orange-300">$${item.optum.toFixed(2)}</td>
         <td class="py-2 px-3 font-mono font-semibold text-cyan-700 dark:text-cyan-300">$${item.wellRx.toFixed(2)}</td>
-        <td class="py-2 px-3 font-mono font-bold ${item.medAssist !== null ? 'text-emerald-600 dark:text-emerald-400' : 'themed-muted'}">
-          ${item.medAssist !== null ? '$0.00' : 'N/A'}
-        </td>
+        <td class="py-2 px-3 font-mono font-bold ${item.medAssist !== null ? 'text-emerald-600 dark:text-emerald-400' : 'themed-muted'}">${item.medAssist !== null ? '$0.00' : 'N/A'}</td>
       </tr>`;
   }).join('');
 }
+
 window.openPharmacyModal = function (pharmId) {
   const pharm = ALL_PHARMACIES.find(p => p.id === pharmId);
   if (!pharm) return;
@@ -1842,6 +1650,7 @@ window.openPharmacyModal = function (pharmId) {
   modal.classList.remove('hidden');
   modal.classList.add('flex');
 };
+
 window.openDiscountHubModal = function () {
   const randomMember = Math.floor(100000 + Math.random() * 899999);
   document.getElementById('dhub-member-id').textContent = `NC${randomMember}`;
@@ -1849,6 +1658,7 @@ window.openDiscountHubModal = function () {
   modal.classList.remove('hidden');
   modal.classList.add('flex');
 };
+
 window.addEventListener('DOMContentLoaded', () => {
   populateSelectors();
   buildInitialSvgAtlas();
@@ -1865,9 +1675,7 @@ window.addEventListener('DOMContentLoaded', () => {
     selectActiveDiscountCard(e.target.value);
   });
   document.querySelectorAll('.quick-preset-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      applyLayoutPreset(btn.getAttribute('data-quick-preset'));
-    });
+    btn.addEventListener('click', () => applyLayoutPreset(btn.getAttribute('data-quick-preset')));
   });
   document.getElementById('open-settings-btn').addEventListener('click', openSettingsDrawer);
   document.getElementById('close-settings-btn').addEventListener('click', closeSettingsDrawer);
@@ -1875,9 +1683,7 @@ window.addEventListener('DOMContentLoaded', () => {
     if (e.target.id === 'settings-drawer-backdrop') closeSettingsDrawer();
   });
   document.querySelectorAll('.preset-card-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      applyLayoutPreset(btn.getAttribute('data-preset'));
-    });
+    btn.addEventListener('click', () => applyLayoutPreset(btn.getAttribute('data-preset')));
   });
   document.getElementById('set-dir-pos').addEventListener('change', e => {
     state.layout.dirPos = e.target.value;
@@ -2021,12 +1827,7 @@ window.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.stock-mode-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       state.stockMode = btn.getAttribute('data-stock-mode');
-      document.querySelectorAll('.stock-mode-btn').forEach(b => {
-        const active = b === btn;
-        b.classList.toggle('themed-surface', active);
-        b.classList.toggle('shadow-sm', active);
-        b.classList.toggle('themed-muted', !active);
-      });
+      syncStockModeButtons();
       renderSidebarDrawer();
       refreshAtlasMap();
     });
