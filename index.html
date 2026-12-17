@@ -31,7 +31,6 @@ tailwind.config = {
 }
 html { font-size: calc(16px * var(--font-scale)); }
 
-/* SCROLL FIX */
 html, body {
   min-height: 100%;
   height: auto;
@@ -90,7 +89,7 @@ body[data-theme="carolina"] {
 
 #workspace-shell {
   display: grid; flex: 1; min-height: 0;
-  overflow: visible; /* SCROLL FIX: was hidden */
+  overflow: visible;
   position: relative; transition: all 0.25s ease;
 }
 #workspace-shell[data-layout="left-split"] {
@@ -116,7 +115,7 @@ body[data-theme="carolina"] {
   grid-template-areas: "map" "directory";
 }
 #directory-panel { grid-area: directory; }
-#map-panel { grid-area: map; min-height: 420px; } /* SCROLL FIX */
+#map-panel { grid-area: map; min-height: 420px; }
 #discount-panel { grid-area: discount; }
 
 @media (max-width: 768px) {
@@ -133,10 +132,37 @@ body[data-theme="carolina"] {
   #printable-card-area, #printable-card-area * { visibility: visible; }
   #printable-card-area { position: fixed; left: 50%; top: 22%; transform: translate(-50%, -22%); width: 450px; box-shadow: none !important; }
 }
+
+/* ========================================================= */
+/* FORCE PAGE SCROLL — overrides flex/grid/inline height locks */
+/* ========================================================= */
+html, body {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  position: static !important;
+}
+body {
+  display: block !important;
+  height: auto !important;
+  min-height: 100vh !important;
+  overflow-y: auto !important;
+}
+#workspace-shell {
+  overflow: visible !important;
+  min-height: auto !important;
+  height: auto !important;
+}
+#directory-panel,
+#map-panel,
+#discount-panel {
+  overflow: visible !important;
+  max-height: none !important;
+}
 </style>
 </head>
-<!-- SCROLL FIX: h-screen -> min-h-screen -->
-<body data-theme="light" class="font-sans antialiased flex flex-col min-h-screen">
+<body data-theme="light" class="font-sans antialiased">
 <header id="app-header" class="themed-header border-b px-3 sm:px-4 py-2 flex flex-wrap items-center justify-between gap-2 shrink-0 z-30 shadow-md">
 <div class="flex items-center gap-2.5">
 <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400 to-blue-600 flex items-center justify-center shadow-inner shrink-0">
